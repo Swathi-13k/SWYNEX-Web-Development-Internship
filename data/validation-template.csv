@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 service cards displayed,24 service cards displayed,PASS,evidence/normal-input.png
+T02,Empty input,No services available message displayed,No services available message displayed,PASS,evidence/empty-input.png
+T03,Constraint violation,Invalid zero-minute duration rejected,25 records read; 24 valid; 1 rejected,PASS,evidence/constraint-violation-console.png
