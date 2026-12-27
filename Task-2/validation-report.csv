@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid booking displays confirmation,Booking confirmation displayed for SERVICE-0001,PASS,evidence/successful-booking.png
+T02,Missing or empty input,Required fields show actionable errors,All three required field errors displayed,PASS,evidence/missing-input.png
+T03,Constraint violation,Invalid email is rejected with a clear error,Please enter a valid email address displayed,PASS,evidence/invalid-input.png
