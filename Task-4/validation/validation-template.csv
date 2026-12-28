@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Mobile responsiveness,Website fits mobile screen,Website fits mobile screen,PASS,T01-mobile.png
+T02,Keyboard navigation,All booking controls accessible by keyboard,Controls accessed and booking submitted using keyboard,PASS,T02-keyboard.png
+T03,Failed data request,Error message displayed when CSV is unavailable,Unable to load service data displayed,PASS,T03-failed-request.png
+T04,Normal booking,Booking confirmation displayed,Booking confirmation received,PASS,T04-normal-booking.png
+T05,Missing name,Booking prevented when name is empty,Browser required-field validation displayed,PASS,T05-missing-name.png
+T06,Invalid slot,Invalid slot rejected,Please select an item in the list displayed,PASS,T06-invalid-slot.png

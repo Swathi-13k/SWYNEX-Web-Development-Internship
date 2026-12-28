@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Booking Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Service Booking</h1>
+        <p>Explore our available services and book your slot.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Available Services</h2>
+            <p id="service-loading">Loading services...</p>
+            <div id="service-list"></div>
+        </section>
+
+        <section class="booking-section">
+            <h2>Book a Service</h2>
+
+            <form id="booking-form">
+                <label for="service-id">Select Service</label>
+                <select id="service-id" required>
+                    <option value="">Choose a service</option>
+                </select>
+
+                <label for="customer-name">Your Name</label>
+                <input type="text" id="customer-name" required>
+
+                <label for="booking-slot">Available Slot</label>
+                <select id="booking-slot" required>
+                    <option value="">Choose a slot</option>
+                </select>
+
+                <button type="submit">Confirm Booking</button>
+            </form>
+
+            <p id="booking-loading" role="status"></p>
+            <div id="booking-result" role="status"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Practice Project | Synthetic Data Only</p>
+    </footer>
+
+    <script src="mock-api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
