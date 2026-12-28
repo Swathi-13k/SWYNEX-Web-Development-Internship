@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Booking confirmation displayed,Booking confirmed successfully with booking ID,PASS,T01-normal-booking.png
+T02,Missing or empty input,Empty name should be rejected,Please fill out this field displayed,PASS,T02-missing-name.png
+T03,Constraint violation,Invalid slot should be rejected,Please select the available slot displayed,PASS,T03-invalid-slot.png
